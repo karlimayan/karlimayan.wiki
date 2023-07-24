@@ -1,4 +1,4 @@
-![](C:\Users\sarve\OneDrive\Desktop\ATLANTIC Courier)Sending a courier internationally by sea freight involves specific considerations due to the nature of the shipping method. Here are some important points to keep in mind when opting for sea freight for your international courier:
+Sending a courier internationally by sea freight involves specific considerations due to the nature of the shipping method. Here are some important points to keep in mind when opting for sea freight for your international courier:
 
 Transit Time: Sea freight typically takes longer than air freight. Consider the transit time and plan accordingly, especially if you have time-sensitive shipments.
 
